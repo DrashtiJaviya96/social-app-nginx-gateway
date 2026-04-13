@@ -1,0 +1,36 @@
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+
+.env
+.env.*
+
+# Logs
+
+*.log
+logs/
+
+# Docker temp files
+
+*.pid
+*.seed
+
+# IDE / Editor
+
+.vscode/
+.idea/
+
+# Temp files
+
+*.swp
+*~
