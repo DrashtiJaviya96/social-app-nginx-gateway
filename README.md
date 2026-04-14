@@ -14,6 +14,9 @@ This project showcases  how to introduce an API Gateway layer in a microservices
 * Nginx acts as a traffic controller
 * Routes requests based on URL path
 * Backend services remain independent
+## Architecture
+<img width="1926" height="1463" alt="social-app-microservice" src="https://github.com/user-attachments/assets/b47740a8-027a-47f0-a750-94880b9f2dd7" />
+
 
 ## Tech Stack
 
